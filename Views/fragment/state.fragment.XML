@@ -1,0 +1,20 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <SelectDialog
+        id="idF4Dialog2"
+        title="Select states"
+         search=".onSearchStates"
+        confirm=".onValueHelpDialogClose2"
+		cancel=".onValueHelpDialogClose2"
+   
+     
+    mode="SingleSelectMaster"
+    items="{ path: '/valueHelp/states' }"
+     selectionChange=".onF4Select">
+
+    <StandardListItem title="{name}" />
+
+    </SelectDialog>
+</core:FragmentDefinition>

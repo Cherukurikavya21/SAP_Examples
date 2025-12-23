@@ -1,0 +1,123 @@
+<core:FragmentDefinition
+controllerName="anteric.training.controllers.sf"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core">
+
+    <VBox class="sapUiSmallMargin">
+     <core:Icon src="sap-icon://navigation-right-arrow"/>
+        <f:SimpleForm id="SimpleFormChange354"
+            editable="true"
+            layout="ResponsiveGridLayout"
+            title="Details"
+            labelSpanXL="2"
+            labelSpanL="2"
+            labelSpanM="2"
+            labelSpanS="12"
+            adjustLabelSpan="false"
+            emptySpanXL="6"
+            emptySpanL="6"
+            emptySpanM="6"
+            emptySpanS="0"
+            columnsXL="1"
+            columnsL="1"
+            columnsM="1"
+            singleContainerFullSize="false">
+
+            <f:content>
+                 <core:Title text="Person"/>
+                 <Label text="First Name"  required="true"/>
+                <Input id="idFirstName"  placeholder=""
+                    liveChange=".onNameValidate" />
+
+                <Label text="Last Name"  required="true"/>
+                <Input id="idLastName" placeholder=""
+                    liveChange=".onNameValidate" />
+ 
+                <Label text="Phone Number"  required="true"/>
+                <Input id="idPhone" placeholder=""
+                       liveChange=".onPhoneChange" />
+
+                <Label text="Email"  required="true"/>
+                <Input id="idEmail" placeholder=""
+                       liveChange=".onEmailChange" />
+
+                <Label text="Street"/>
+                <Input placeholder=""/>                 
+                
+
+
+                <Label text="House No"/>
+                <Input value="" placeholder="">                
+                </Input>
+
+                <Label text=" PinCode"/>
+                <Input id="idPincode" placeholder=""
+                       liveChange=".onpincodeChange" />
+                     
+                <Label text="City"/>
+                <Input id="idCityInput"
+                       showValueHelp="true"
+                       valueHelpOnly="true"
+                       valueHelpRequest=".onF4Open"
+                       />
+
+                <Label text="Country"/>
+                <Input id="idCountryInput"
+                       showValueHelp="true"
+                       valueHelpOnly="true"
+                       valueHelpRequest=".onHelpOpen" 
+                      />
+
+                <Label text="States"/>
+                <Input id="idstatesInput"
+                       showValueHelp="true"
+                       valueHelpOnly="true"
+                       valueHelpRequest=".onF4Open2"
+                        />
+
+             
+                 <core:Title text="Educationa Details"/>
+                 <Label text="10th School Name" required="true"/>
+                <Input placeholder="" />
+
+
+                <Label text="10th Percentage" required="true"/>
+                <Input id="idTenthPercent" placeholder=""
+                      liveChange=".onTenthPercentageChange" />
+
+                <Label text="Intermediate" required="true"/>
+                <Input placeholder="" />
+
+
+                <Label text="B.Tech/Degree" required="true"/>
+               <Input placeholder=""/>
+
+
+                <Label text="University" required="true"/>
+               <Input id="idUniversityInput"
+                       showValueHelp="true"
+                       valueHelpOnly="true"
+                       valueHelpRequest=".onHelpOpen1"
+                      />
+
+
+                <Label text="Percentage/CGPA" required="true"/>
+                <Input value="" placeholder="">                   
+                </Input>
+                       
+                <Label text="Address"/>
+                <Input value="" placeholder="">                   
+                </Input>
+               
+            </f:content>
+        </f:SimpleForm>
+
+             <Button press="onSubmit" text="Submit">
+             </Button>
+
+    </VBox>
+
+</core:FragmentDefinition>

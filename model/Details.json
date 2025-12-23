@@ -1,0 +1,51 @@
+{
+  "person": {
+    "firstName": "",
+    "lastName": "",
+    "phone": "",
+    "email": "",
+    "street": "",
+    "houseNo": "",
+    "pincode": "",
+    "city": "",
+    "country": "",
+    "state": ""
+  },
+
+  "education": {
+    "tenthSchoolName": "",
+    "tenthPercentage": "",
+    "intermediateSchool": "",
+    "degree": "",
+    "university": "",
+    "percentageOrCgpa": "",
+    "address": ""
+  },
+
+  "valueHelp": {
+    "city": [
+      { "name": "Hyderabad" },
+      { "name": "Bangalore" },
+      { "name": "Chennai" },
+      { "name": "Mumbai" }
+    ],
+    "country": [
+      { "name": "India" },
+      { "name": "USA" },
+      { "name": "Canada" },
+      { "name": "Australia" }
+    ],
+    "states": [
+      { "name": "Telangana" },
+      { "name": "Andhra Pradesh" },
+      { "name": "Karnataka" },
+      { "name": "Tamil Nadu" }
+    ],
+    "University": [
+      { "name": "JNTU Hyderabad" },
+      { "name": "Osmania University" },
+      { "name": "Anna University" },
+      { "name": "IIT Bombay" }
+    ]
+  }
+}

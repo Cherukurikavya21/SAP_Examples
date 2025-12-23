@@ -1,0 +1,20 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <SelectDialog
+        id="idF4Dialog"
+        title="Select city"
+        search=".onSearchCity"
+        confirm=".onValueHelpDialogClose"
+		cancel=".onValueHelpDialogClose"
+   
+     
+    mode="SingleSelectMaster"
+    items="{ path: '/valueHelp/city' }"
+     selectionChange=".onF4Select">
+
+    <StandardListItem title="{name}" />
+
+    </SelectDialog>
+</core:FragmentDefinition>

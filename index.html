@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- <meta http-equiv="X-UA-Compatible" content="IE=edge"> -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Managing Dependencies</title>
+
+    <script
+        id="sap-ui-bootstrap"
+        src="https://openui5.hana.ondemand.com/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_belize"
+        data-sap-ui-libs="sap.m"
+        data-sap-ui-compatversion="edge"
+        data-sap-ui-preload="async"
+        data-sap-ui-resourceroots='{"anteric.training":"./"}'>
+    </script>
+
+    <script>
+        sap.ui.getCore().attachInit(function () {
+
+            sap.ui.require(["sap/ui/core/mvc/View"], function (View) {
+
+                View.create({
+                    id: "myView",
+                    viewName: "anteric.training.Views.App",
+                    type: sap.ui.core.mvc.ViewType.XML
+                }).then(function (oView) {        // CALLBACK, not promise
+                    oView.placeAt("content");
+                });
+
+            });
+        });
+    </script>
+</head>
+
+<body class="sapUiBody" id="content">
+    <!-- <p>Hello Anteric Info Welcome to Ui5 Training</p> -->
+</body>
+
+</html>

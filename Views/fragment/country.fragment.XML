@@ -1,0 +1,20 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <SelectDialog
+        id="idF4Dialog1"
+        title="Select country"
+        search=".onSearchCountry"
+        confirm=".onValueHelpDialogClose1"
+		cancel=".onValueHelpDialogClose1"
+   
+     
+    mode="SingleSelectMaster"
+    items="{ path: '/valueHelp/country' }"
+     selectionChange=".onF4Select">
+
+    <StandardListItem title="{name}" />
+
+    </SelectDialog>
+</core:FragmentDefinition>

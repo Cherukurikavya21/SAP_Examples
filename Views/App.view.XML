@@ -1,0 +1,8 @@
+<mvc:View 
+   controllerName="anteric.training.controllers.App"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc" >
+
+   <mvc:XMLView id="sf" viewName="anteric.training.Views.sf"/>
+  
+</mvc:View>
